@@ -3,7 +3,7 @@
 Two worked examples. Both are fully fictional.
 
 - Fictional people. Fictional businesses.
-- Phone numbers use the reserved 555 range only.
+- Phone fixtures use the reserved North American 555-0100–0199 example range in E.164 format in the fictional source; recap outputs are masked.
 - No real call was made for either example.
 
 Each example shows the full recap format:
@@ -30,9 +30,11 @@ The reader needs the dates, the total price, and the confirmation number — in 
 |---|---|
 | Reader | Pat Alvarez (fictional) |
 | Business | Harbor View Hotel (fictional) |
-| Phone | (555) 555-0142 |
+| Phone | ••• 0142 |
 | Spoke with | Dana, front desk (fictional) |
 | Call goal | Confirm the booking. Get the total price. Get the confirmation number read back. |
+
+Source-call consent notes (fictional): explicit user intent, AI disclosure, and right-party confirmation were recorded.
 
 ### Outcome — 1 line
 
@@ -105,25 +107,28 @@ The reader needs the appointment date, the time, and the confirmation number —
 |---|---|
 | Reader | Sam Ortiz (fictional) |
 | Business | Northside Clinic (fictional) |
-| Phone | (555) 555-0176 |
+| Phone | ••• 0176 |
 | Spoke with | Lee, scheduling desk (fictional) |
 | Call goal | Book the check-up. Get the date, time, and confirmation number read back. |
 
+Source-call consent notes (fictional): explicit user intent, AI disclosure, and right-party confirmation were recorded.
+
 ### Outcome — 1 line
 
-**Appointment NOT booked. Two facts failed their checks. Nothing was put on the calendar.**
+**Appointment status UNKNOWN. Two facts failed their checks; no new calendar entry was made.**
 
 ### Key facts
 
 | Fact | Value | Tag |
 |---|---|---|
 | Appointment day as spoken | "Tuesday, April 8, 2027" | **SAID, NOT READ BACK** |
-| Real calendar day | April 8, 2027 is a **Thursday**, not a Tuesday | **VERIFIED** (checked against the calendar) |
 | Appointment time | 10:30 AM Pacific | **SAID, NOT READ BACK** |
 | Confirmation number, first heard | CLN-739205 | **SAID, NOT READ BACK** |
 | Confirmation number on read-back | CLN-73920**8** | **SAID, NOT READ BACK** |
 | Room / check-in desk | Not established on the call | **UNKNOWN** |
 | What to bring | Photo ID and insurance card | **SAID, NOT READ BACK** |
+
+Independent calendar check (not a call-confirmed fact): April 8, 2027 is a **Thursday**, not a Tuesday.
 
 The two problems, in plain words:
 
@@ -143,8 +148,8 @@ The two problems, in plain words:
 
 | Step | Owner | Due |
 |---|---|---|
-| Call the clinic again. Ask one question only: "Is it Tuesday, April 6, or Thursday, April 8?" | Agent | Monday, March 8, 2027 |
-| On the same call, get the confirmation number read back digit by digit a second time | Agent | Monday, March 8, 2027 |
+| Propose a verification-only follow-up to the host/user; obtain fresh intent before any call. Ask whether the existing appointment is Tuesday, April 6, or Thursday, April 8; do not rebook it | Host + Reader | Monday, March 8, 2027 |
+| If that follow-up is authorized, get the existing confirmation number read back digit by digit | Host | Monday, March 8, 2027 |
 | Do NOT add anything to the calendar until the new recap verdict is PASS | Agent + Reader | Until re-confirmed |
 
 ### The 7 gates
@@ -166,8 +171,8 @@ The two problems, in plain words:
 Two gates failed, and neither can be repaired from this call alone.
 
 - Nothing goes on the calendar.
-- The appointment is **not** treated as booked.
-- The fix is one short re-confirmation call that asks only the two failed questions.
+- The existing appointment may still be booked; its status remains **UNKNOWN**.
+- The host/user may authorize a short verification-only follow-up about the existing appointment. This skill neither places that call nor books a replacement.
 
 When in doubt, do not act.
 

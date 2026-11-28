@@ -13,7 +13,7 @@ It is provider-agnostic: it works on the result of a CALL-E call, another voice 
 
 ## Why this format
 
-For a reader with dyslexia, an audio call is the worst possible record: it cannot be re-read, and spoken dates, times, and numbers are easy to mis-hear and hard to hold in memory. The recap is the record. It must be:
+For some readers with dyslexia, a written recap can make spoken dates, times, and numbers easier to re-check. Preferences vary; use this format when the reader wants it. The recap must be:
 
 - **Written, not audio** — something the reader can re-check at their own pace
 - **Tables first** — big labels, short phrases, no long paragraphs
@@ -29,9 +29,11 @@ Do not use it to place, schedule, or retry a call. It has no calling capability.
 
 ## The workflow
 
+Before using this workflow, read `references/safety.md` for privacy, consent, action limits, and high-consequence boundaries.
+
 ### Step 1 — Collect the source record
 
-Gather, from the host: the call goal, the transcript or result record, who was spoken with (name and role), and any earlier calls to the same destination. If there is no transcript or result record, the recap is one line: the outcome is UNKNOWN.
+Gather, from the host: the call goal, the transcript or result record, who was spoken with (name and role), and any earlier calls to the same destination. If there is no transcript or result record, return **BLOCKED — outcome UNKNOWN; no source record.**
 
 ### Step 2 — Build the recap in this exact shape
 
